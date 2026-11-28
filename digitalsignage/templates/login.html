@@ -84,7 +84,10 @@
 <main class="form-signin w-100 m-auto">
     <img class="mb-4" src="/static/tinbox.png" alt="" width="72" height="57">
     <h1 class="h3 mb-3 fw-normal">Please sign in</h1>
-    <a href="/auth/login/keycloak" class="w-100 btn btn-lg btn-primary" type="submit">Sign in with Wannabe</a>
+    <form method="post" action="{% url 'social:begin' 'keycloak' %}">
+        {% csrf_token %}
+        <button type="submit" class="w-100 btn btn-lg btn-primary">Sign in with Wannabe</button>
+    </form>
 </main>
 
     
