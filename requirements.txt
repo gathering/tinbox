@@ -1,6 +1,6 @@
 Django==6.1.4
-django-allauth==65.21.1
-django-guardian==3.5.2
+django-allauth==65.23.2
+django-guardian==3.5.3
 gunicorn==27.0.1
 mysqlclient==2.3.2
 pillow==13.0.0
