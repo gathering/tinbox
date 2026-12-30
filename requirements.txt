@@ -4,6 +4,6 @@ django-guardian==3.5.3
 gunicorn==27.0.1
 mysqlclient==2.3.2
 pillow==13.0.0
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 social-auth-app-django==8.3.0
 social-auth-core==7.4.0
